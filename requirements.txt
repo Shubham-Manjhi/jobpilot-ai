@@ -1,0 +1,11 @@
+opencv-python
+pyautogui
+pytesseract
+selenium
+pillow
+fastapi
+uvicorn
+playwright
+
+# To install the requirements, use the following command:
+# pip install -r requirements.txt
